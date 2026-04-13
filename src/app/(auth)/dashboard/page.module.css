@@ -1,0 +1,95 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.heading {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-dark-aqua);
+}
+
+.legend {
+    display: flex;
+    gap: 16px;
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #555;
+}
+
+.legendDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.legendDotSensor {
+    background: #8B5E3C;
+}
+
+.legendDotRaw {
+    background: #2E7D32;
+}
+
+.messageList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.empty {
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+    padding: 48px 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    border-left: 4px solid transparent;
+    padding: 14px 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cardSensor {
+    border-left-color: #8B5E3C;
+}
+
+.cardRaw {
+    border-left-color: #2E7D32;
+}
+
+.cardTopic {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-aqua-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.cardMeta {
+    font-size: 13px;
+    color: #444;
+}
+
+.cardPre {
+    margin: 0;
+    font-size: 12px;
+    background: var(--color-soft-aqua);
+    border-radius: 6px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    color: var(--color-dark-aqua);
+}

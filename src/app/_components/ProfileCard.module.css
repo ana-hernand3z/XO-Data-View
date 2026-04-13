@@ -1,0 +1,44 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  background-color: var(--color-dark-aqua);
+  border: 2px solid var(--color-aqua-blue);
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  padding: 16px;
+  text-align: center;
+  gap: 8px;
+}
+
+.card:hover {
+  background-color: var(--color-aqua-blue);
+  transform: translateY(-2px);
+}
+
+.card:active {
+  transform: translateY(0);
+}
+
+.name {
+  color: var(--color-soft-aqua);
+  font-size: 0.75rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.role {
+  color: var(--color-aqua-blue);
+  font-size: 0.625rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.card:hover .role {
+  color: var(--color-soft-aqua);
+}

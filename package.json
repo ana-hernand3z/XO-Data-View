@@ -9,8 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@aws-amplify/pubsub": "^6.1.69",
+    "@aws-sdk/client-cognito-identity": "^3.1029.0",
+    "@aws-sdk/client-dynamodb": "^3.1029.0",
+    "@aws-sdk/client-s3": "^3.1028.0",
+    "@aws-sdk/credential-provider-node": "^3.972.30",
+    "@aws-sdk/lib-dynamodb": "^3.1029.0",
+    "@aws-sdk/protocol-http": "^3.370.0",
+    "@aws-sdk/signature-v4": "^3.370.0",
+    "aws-amplify": "^6.16.3",
+    "mqtt": "^5.15.1",
     "next": "16.2.2",
+    "node-fetch": "^3.3.2",
     "react": "19.2.4",
+    "react-calendar": "^6.0.1",
     "react-dom": "19.2.4"
   },
   "devDependencies": {

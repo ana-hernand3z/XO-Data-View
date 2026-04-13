@@ -1,6 +1,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --color-dark-aqua: #003746;
+  --color-aqua-blue: #74C7D6;
+  --color-soft-aqua: #E9F2F4;
 }
 
 @media (prefers-color-scheme: dark) {
