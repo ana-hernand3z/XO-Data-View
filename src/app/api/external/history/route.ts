@@ -5,8 +5,8 @@ import { createGunzip } from 'zlib'
 import { Readable } from 'stream'
 
 const creds = {
-  accessKeyId: process.env.AWS_ACCESS_KEY!,
-  secretAccessKey: process.env.AWS_SECRET_KEY!,
+  accessKeyId: process.env.AWS_ACCESS_KEY_M!,
+  secretAccessKey: process.env.AWS_SECRET_KEY_M!,
 }
 
 const s3 = new S3Client({ region: process.env.AWS_REGION!, credentials: creds })
